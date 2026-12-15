@@ -1,0 +1,71 @@
+{
+ "base/energy": {
+  "hidden": [
+   128,
+   64
+  ],
+  "dropout": 0.1,
+  "lr": 0.0003,
+  "wd": 0.0,
+  "batch": 512,
+  "val_mae": 3.931445742122217
+ },
+ "base/duration": {
+  "hidden": [
+   256,
+   128,
+   64
+  ],
+  "dropout": 0.1,
+  "lr": 0.001,
+  "wd": 1e-05,
+  "batch": 256,
+  "val_mae": 1.5262372402072553
+ },
+ "hist/energy": {
+  "hidden": [
+   128,
+   64
+  ],
+  "dropout": 0.1,
+  "lr": 0.0003,
+  "wd": 0.0,
+  "batch": 512,
+  "val_mae": 3.654343338120078
+ },
+ "hist/duration": {
+  "hidden": [
+   256,
+   128,
+   64
+  ],
+  "dropout": 0.1,
+  "lr": 0.001,
+  "wd": 1e-05,
+  "batch": 256,
+  "val_mae": 1.4238719616689866
+ },
+ "hist+inputs/energy": {
+  "hidden": [
+   256,
+   128,
+   64
+  ],
+  "dropout": 0.1,
+  "lr": 0.001,
+  "wd": 1e-05,
+  "batch": 256,
+  "val_mae": 3.297318802870921
+ },
+ "hist+inputs/duration": {
+  "hidden": [
+   128,
+   64
+  ],
+  "dropout": 0.1,
+  "lr": 0.0003,
+  "wd": 0.0001,
+  "batch": 256,
+  "val_mae": 1.422640029524052
+ }
+}

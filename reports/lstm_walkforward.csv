@@ -1,0 +1,7 @@
+horizon,model,scope,MAE,RMSE,MAPE%,split
+1,lstm walk-forward 365d,all,2.3322117,5.0211596,36.016468,covid
+1,lstm walk-forward 365d,site0,2.5959332,6.010813,54.098976,covid
+1,lstm walk-forward 365d,site1,2.068711,3.7819767,25.779766,covid
+24,lstm walk-forward 365d,all,5.301282,11.452248,80.88383,covid
+24,lstm walk-forward 365d,site0,3.8713622,7.3888855,63.368137,covid
+24,lstm walk-forward 365d,site1,6.730003,14.410004,90.79962,covid
